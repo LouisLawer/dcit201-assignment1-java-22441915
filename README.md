@@ -2,7 +2,7 @@
 
 **Name:** Lawer Louis Nene Narteh
 **Student ID:** 22441915
-**Public repository:** REPO_LINK_HERE
+**Public repository:** https://github.com/LouisLawer/dcit201-assignment1-java-22441915
 
 ## Structure
 
